@@ -210,6 +210,8 @@ adexc.me
 adexchangeclear.com
 adform.net
 adguard.o3oy5wfla2ez.top
+adguardns.com
+adguardns.org
 adgully.com
 adiktive.b-cdn.net
 adinplay.com
@@ -235,6 +237,7 @@ adpushup-d.openx.net
 adrien.shurl.online
 ads.pinterest.com
 ads4pc.com
+adsanalypro.com
 adsco.re
 adsdk.microsoft.com
 adsdkprod.afd.azureedge.net
@@ -266,6 +269,7 @@ advoncommerce.com
 advotion.g2afse.com
 adxadserv.com
 adxadtracker.com
+adxinsight.com
 adxserve.com
 adxsrve.com
 adzilla.meme
@@ -984,7 +988,10 @@ cdn-fc.com
 cdn-gateway.vidazoo.com
 cdn-settings.appsflyersdk.com.cdn.cloudflare.net
 cdn.1vag.com
+cdn.adguardns.com
+cdn.adguardns.org
 cdn.admatic.com.tr
+cdn.adxinsight.com
 cdn.allsportsflix.xyz
 cdn.ay.gy
 cdn.bangkazza.com
@@ -1018,10 +1025,12 @@ cdn.judge.me
 cdn.knightlab.com
 cdn.l1vec4ms.com
 cdn.l1vec4ms.com.sds.rncdn7.com
+cdn.lede-openproject.org
 cdn.liftoff-creatives.io
 cdn.linkedin.oribi.io
 cdn.liveply.me
 cdn.nolive.me
+cdn.openwrt-project.org
 cdn.optkit.com
 cdn.otnolatrnup.com
 cdn.pbbl.co
@@ -2927,6 +2936,7 @@ leakvideo7.live
 leakvideo8.live
 leakviralxx10.click
 leasewebultracdn.com
+lede-openproject.org
 lehsrv.com
 lemo-iptv.tenereteam.com
 lemo-tv.org
@@ -3704,6 +3714,7 @@ oogneenu.net
 op.cedarz.top
 open-plugin.com
 openloadxxx.com
+openwrt-project.org
 openx.com
 openx.net
 openxcdn.net
@@ -5500,6 +5511,9 @@ unsilent-hosen-unsuppliant.xyz
 unstoppablecreators.com
 untilmaterialtail.top
 untzd.com
+up.adguardns.com
+up.adguardns.org
+up.adsanalypro.com
 up4cash.com
 upalocstat.top
 upapi.net
